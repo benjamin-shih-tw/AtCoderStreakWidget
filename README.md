@@ -36,6 +36,29 @@ AtCoderStreakWidget/
 
 ---
 
+## 🚀 1-Minute Quick Start (1分鐘極速安裝教學)
+
+如果您想用最快速度在手機或模擬器上跑起來，請遵循以下超精簡 4 步驟：
+
+1. **下載程式碼 (Terminal)**：
+   ```bash
+   git clone https://github.com/benjamin-shih-tw/AtCoderStreakWidget.git
+   ```
+2. **建立 Xcode 專案與 Target**：
+   * 在 Xcode 中建立一個 iOS SwiftUI App 專案，命名為 `AtCoderStreakWidget`。
+   * 新增一個 **Widget Extension** Target，命名為 `AtCoderWidgetExtension`（**不要**勾選 Live Activity 與 Configuration Intent）。
+3. **拖曳匯入與衝突清理**：
+   * 將 `Shared/` 目錄拖入 Xcode（**同時勾選** App 與 Widget Target）。
+   * 將 `App/` 目錄拖入 Xcode（**僅勾選** App Target），並刪除預設的 `ContentView.swift`、`AtCoderStreakWidgetApp.swift`、`Item.swift`。
+   * 將 `Widget/` 目錄拖入 Xcode（**僅勾選** Widget Target），並將預設資料夾中自動產生的 `.swift` 模板檔案（如 `AtCoderWidgetExtension.swift`、`AppIntent.swift` 等）全部刪除。
+4. **啟用 App Groups**：
+   * 在 App 與 Widget Target 的 `Signing & Capabilities` 中各別新增 **App Groups**，勾選相同的 ID（如 `group.你的帳號.AtCoderStreakWidget`）。
+   * 打開 Xcode 中的 `AtCoderSharedStorage.swift`，將 `appGroupIdentifier` 修改為您建立的相同 ID。
+
+**🎉 完成！選取您的 iPhone 或模擬器，點擊 Play (執行) 即可啟動！**
+
+---
+
 ## 🛠️ Setup Instructions in Xcode
 
 Follow these steps to build and run the project inside Xcode:
